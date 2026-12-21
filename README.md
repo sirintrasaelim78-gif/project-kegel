@@ -30,7 +30,7 @@ Project Kegel 用 Codex 做了四组计算实验，另用文献讨论男性盆�
 |计算模拟|4,844 个模块内设计点 × 3 套假设。合计 14,532 行，按全部输入去重得 14,520 种情景。另有 164,808 个衍生轨迹点|[数据字典](data/simulated/README.md) · [参数](data/parameters/model.json) · [方程](simulation/README.md)|
 |示意动画|程序构建的人体曲面、关节、器官和动作。颜色、移动幅度均无生理标定|[动画参数](visualization/README.md) · [可读源码](visualization/anatomy-src.js)|
 
-直接下载 [动作与呼吸](data/simulated/actions.csv)、[姿势](data/simulated/posture.csv)、[强度](data/simulated/effort.csv)、[疲劳](data/simulated/fatigue.csv) 和 [逐阶段轨迹](data/simulated/trace.csv)。第五组为文献综述，未计算性功能改善率。轨迹和主表不能合并计作独立样本。
+[一次下载实验数据和复现代码（ZIP）](https://github.com/sirintrasaelim78-gif/project-kegel/releases/download/v1.0.0/kegel-data-v1.0.0.zip)。也可分别下载 [动作与呼吸](data/simulated/actions.csv)、[姿势](data/simulated/posture.csv)、[强度](data/simulated/effort.csv)、[疲劳](data/simulated/fatigue.csv) 和 [逐阶段轨迹](data/simulated/trace.csv)。第五组为文献综述，未计算性功能改善率。轨迹和主表不能合并计作独立样本。
 
 ## 如何使用网站
 

@@ -9,27 +9,54 @@
   color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
-.records .rec-heading, .records .rec-head, .records .rec-foot, .records .history li {
+.records .rec-heading,
+.records .rec-head,
+.records .rec-foot,
+.records .history li {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
 }
-.records .rec-heading {margin: 0 3px 22px}
-.records h1 {font-size: clamp(27px, 4vw, 36px); letter-spacing: -.035em; line-height: 1.3}
-.records h2 {font-size: 19px; font-weight: 650}
-.records .rec-heading span, .records .metrics span, .records .month-nav,
-.records .month-count, .records .history button, .records .empty div {
+.records .rec-heading {
+  margin: 0 3px 22px;
+}
+.records h1 {
+  font-size: clamp(27px, 4vw, 36px);
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+.records h2 {
+  font-size: 19px;
+  font-weight: 650;
+}
+.records .rec-heading span,
+.records .metrics span,
+.records .month-nav,
+.records .month-count,
+.records .history button,
+.records .empty div {
   display: flex;
   align-items: center;
   gap: 7px;
 }
-.records .rec-heading span, .records .rec-head span, .records .month-count,
-.records .history p, .records .empty p, .records .rec-foot {
+.records .rec-heading span,
+.records .rec-head span,
+.records .month-count,
+.records .history p,
+.records .empty p,
+.records .rec-foot {
   font-size: 13px;
   color: var(--soft);
 }
-.records [role=alert] {background: #fff0e6; color: #953d23; padding: 13px 18px; border-radius: 14px; font-size: 14px; margin-bottom: 16px}
+.records [role='alert'] {
+  background: #fff0e6;
+  color: #953d23;
+  padding: 13px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
 .records article {
   background: #fff;
   border: 1px solid var(--line);
@@ -37,80 +64,299 @@
   box-shadow: 0 6px 24px #35557604;
   padding: 23px 26px;
 }
-.records .metrics {display: grid; grid-template-columns: 1fr 1fr 1fr 1.25fr; padding: 23px 0}
-.records .metrics > div {position: relative; padding-left: clamp(18px, 4vw, 44px)}
-.records .metrics > div + div::after {content: ""; position: absolute; top: 10%; left: 0; height: 80%; border-left: 1px solid var(--line)}
-.records .metrics span {font-size: 14px; color: var(--soft)}
-.records .metrics svg {color: var(--teal)}
-.records .metrics div:nth-child(2) svg {color: #e97547}
-.records .metrics div:nth-child(3) svg {color: #5074cc}
-.records .metrics b {font-size: clamp(19px,2.3vw,26px); font-weight: 600; display: block; margin-top: 6px; line-height: 1.3}
-.records .rec-grid {display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 18px; margin-top: 18px}
-.records .rec-head {height: 38px}
-.records .history:has(.empty) {align-self: stretch}
-.records .month-nav {gap: 3px}
-.records .month-nav button, .records .dates button {
+.records .metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1.25fr;
+  padding: 23px 0;
+}
+.records .metrics > div {
+  position: relative;
+  padding-left: clamp(18px, 4vw, 44px);
+}
+.records .metrics > div + div::after {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: 0;
+  height: 80%;
+  border-left: 1px solid var(--line);
+}
+.records .metrics span {
+  font-size: 14px;
+  color: var(--soft);
+}
+.records .metrics svg {
+  color: var(--teal);
+}
+.records .metrics div:nth-child(2) svg {
+  color: #e97547;
+}
+.records .metrics div:nth-child(3) svg {
+  color: #5074cc;
+}
+.records .metrics b {
+  font-size: clamp(19px, 2.3vw, 26px);
+  font-weight: 600;
+  display: block;
+  margin-top: 6px;
+  line-height: 1.3;
+}
+.records .rec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 18px;
+  margin-top: 18px;
+}
+.records .rec-head {
+  height: 38px;
+}
+.records .history:has(.empty) {
+  align-self: stretch;
+}
+.records .month-nav {
+  gap: 3px;
+}
+.records .month-nav button,
+.records .dates button {
   display: grid;
   place-items: center;
   width: 37px;
   height: 37px;
   border-radius: 50%;
 }
-.records .month-nav button {color: var(--soft)}
-.records [data-next] svg {transform: rotate(180deg)}
-.records .month-nav button:enabled:hover {background: #eff6f8}
-.records .dates {display: grid; grid-template-columns: repeat(7,1fr); place-items: center; gap: 7px 0; margin: 15px -6px 18px}
-.records .dates span {font-size: 13px; color: var(--soft); margin-bottom: 7px}
-.records .dates button {font-size: 15px; position: relative}
-.records .dates button:disabled {opacity: 1; color: #536e81}
-.records .dates button[aria-current] {box-shadow: inset 0 0 0 1.5px var(--teal); color: var(--teal)}
-.records .dates .done {background: var(--mint); color: #00675f; font-weight: 650}
-.records .dates .done::after {content:""; width: 4px; height: 4px; position: absolute; bottom: 3px; background: currentColor; border-radius: 50%}
-.records .dates .done:hover, .records .dates .done[aria-pressed=true], .records .empty a:hover {color: white; background: var(--teal)}
-.records .month-count {border-top: 1px solid var(--line); gap: 4px; padding-top: 17px}
-.records .month-count i {width: 3px; height: 3px; background: #a5b9c3; border-radius: 50%; margin: 0 7px}
-.records .month-count b {color: var(--ink)}
-.records .history {min-height: 395px; display: flex; flex-direction: column}
-.records .history ul {margin: 0; padding: 0; list-style: none}
-.records .history li {padding: 15px 0}
-.records .history li + li {border-top: 1px solid var(--line)}
-.records .history li:last-child {padding-bottom: 0}
-.records .history strong {font-weight: 600}
-.records .history li span {font-size: 13px; color: var(--teal); margin-left: 9px}
-.records .history li p {line-height: 1.65; margin-top: 4px}
-.records .history button {font-size: 14px; color: var(--teal); min-height: 38px}
-.records .history [data-download] {padding: 0 13px; border-radius: 20px; background: #eaf9f6; flex-shrink: 0}
-.records .history [data-download]:hover {background: #d5f5ec}
-.records .history [data-more] {margin: 20px auto 0}
-.records .empty {margin: auto; padding: 32px 0; text-align: center}
-.records .empty div {justify-content: center; margin: auto auto 18px; color: var(--teal); width: 68px; height: 68px; border-radius: 50%; background: var(--mint); font-size: 27px}
-.records .empty p {margin: 5px auto 18px}
-.records .empty a {display: inline-block; font-size: 15px; font-weight: 550; padding: 10px 25px; border-radius: 24px; color: white; background: var(--ink)}
-.records .rec-foot {gap: 12px; margin: 12px 4px 0; min-height: 44px}
-.records .rec-foot button {color: #a0442d; padding: 12px 0; flex-shrink: 0}
-.records .rec-foot button:hover, .records .history [data-all]:hover {text-decoration: underline; text-underline-offset: 3px}
+.records .month-nav button {
+  color: var(--soft);
+}
+.records [data-next] svg {
+  transform: rotate(180deg);
+}
+.records .month-nav button:enabled:hover {
+  background: #eff6f8;
+}
+.records .dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  place-items: center;
+  gap: 7px 0;
+  margin: 15px -6px 18px;
+}
+.records .dates span {
+  font-size: 13px;
+  color: var(--soft);
+  margin-bottom: 7px;
+}
+.records .dates button {
+  font-size: 15px;
+  position: relative;
+}
+.records .dates button:disabled {
+  opacity: 1;
+  color: #536e81;
+}
+.records .dates button[aria-current] {
+  box-shadow: inset 0 0 0 1.5px var(--teal);
+  color: var(--teal);
+}
+.records .dates .done {
+  background: var(--mint);
+  color: #00675f;
+  font-weight: 650;
+}
+.records .dates .done::after {
+  content: '';
+  width: 4px;
+  height: 4px;
+  position: absolute;
+  bottom: 3px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.records .dates .done:hover,
+.records .dates .done[aria-pressed='true'],
+.records .empty a:hover {
+  color: white;
+  background: var(--teal);
+}
+.records .month-count {
+  border-top: 1px solid var(--line);
+  gap: 4px;
+  padding-top: 17px;
+}
+.records .month-count i {
+  width: 3px;
+  height: 3px;
+  background: #a5b9c3;
+  border-radius: 50%;
+  margin: 0 7px;
+}
+.records .month-count b {
+  color: var(--ink);
+}
+.records .history {
+  min-height: 395px;
+  display: flex;
+  flex-direction: column;
+}
+.records .history ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.records .history li {
+  padding: 15px 0;
+}
+.records .history li + li {
+  border-top: 1px solid var(--line);
+}
+.records .history li:last-child {
+  padding-bottom: 0;
+}
+.records .history strong {
+  font-weight: 600;
+}
+.records .history li span {
+  font-size: 13px;
+  color: var(--teal);
+  margin-left: 9px;
+}
+.records .history li p {
+  line-height: 1.65;
+  margin-top: 4px;
+}
+.records .history button {
+  font-size: 14px;
+  color: var(--teal);
+  min-height: 38px;
+}
+.records .history [data-download] {
+  padding: 0 13px;
+  border-radius: 20px;
+  background: #eaf9f6;
+  flex-shrink: 0;
+}
+.records .history [data-download]:hover {
+  background: #d5f5ec;
+}
+.records .history [data-more] {
+  margin: 20px auto 0;
+}
+.records .empty {
+  margin: auto;
+  padding: 32px 0;
+  text-align: center;
+}
+.records .empty div {
+  justify-content: center;
+  margin: auto auto 18px;
+  color: var(--teal);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--mint);
+  font-size: 27px;
+}
+.records .empty p {
+  margin: 5px auto 18px;
+}
+.records .empty a {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 550;
+  padding: 10px 25px;
+  border-radius: 24px;
+  color: white;
+  background: var(--ink);
+}
+.records .rec-foot {
+  gap: 12px;
+  margin: 12px 4px 0;
+  min-height: 44px;
+}
+.records .rec-foot button {
+  color: #a0442d;
+  padding: 12px 0;
+  flex-shrink: 0;
+}
+.records .rec-foot button:hover,
+.records .history [data-all]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 @media (max-width: 800px) {
-  .records {width: min(510px, 92%); margin-bottom: 12px}
-  .records .rec-heading {margin-bottom: 16px}
-  .records .metrics {grid-template-columns: 1fr 1.25fr; gap: 17px 0; padding: 17px 0}
-  .records .metrics > div {padding-left: 21px}
-  .records .metrics > div:nth-child(3)::after {display: none}
-  .records .metrics b {margin-top: 4px}
-  .records .metrics span {font-size: 13px}
-  .records .rec-grid {grid-template-columns: 1fr; gap: 13px; margin-top: 13px}
-  .records .history {min-height: 0}
-  .records .history, .records .calendar {padding: 16px 19px}
-  .records .empty {padding: 20px 0}
-  .records .dates {gap: 4px 0; margin: 11px -8px 13px}
-  .records .dates button {width: min(10vw, 37px); height: min(10vw, 37px); font-size: 14px}
-  .records .month-count {padding-top: 13px}
-  .records .rec-foot {font-size: 12px}
-  .records h2 {font-size: 18px}
+  .records {
+    width: min(510px, 92%);
+    margin-bottom: 12px;
+  }
+  .records .rec-heading {
+    margin-bottom: 16px;
+  }
+  .records .metrics {
+    grid-template-columns: 1fr 1.25fr;
+    gap: 17px 0;
+    padding: 17px 0;
+  }
+  .records .metrics > div {
+    padding-left: 21px;
+  }
+  .records .metrics > div:nth-child(3)::after {
+    display: none;
+  }
+  .records .metrics b {
+    margin-top: 4px;
+  }
+  .records .metrics span {
+    font-size: 13px;
+  }
+  .records .rec-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    margin-top: 13px;
+  }
+  .records .history {
+    min-height: 0;
+  }
+  .records .history,
+  .records .calendar {
+    padding: 16px 19px;
+  }
+  .records .empty {
+    padding: 20px 0;
+  }
+  .records .dates {
+    gap: 4px 0;
+    margin: 11px -8px 13px;
+  }
+  .records .dates button {
+    width: min(10vw, 37px);
+    height: min(10vw, 37px);
+    font-size: 14px;
+  }
+  .records .month-count {
+    padding-top: 13px;
+  }
+  .records .rec-foot {
+    font-size: 12px;
+  }
+  .records h2 {
+    font-size: 18px;
+  }
 }
 @media (max-width: 365px) {
-  .records .metrics > div {padding-left: 15px}
-  .records .metrics b {font-size: 17px}
-  .records .history [data-download] {font-size: 13px; padding: 0 9px}
-  .records .history li p {font-size: 12px}
-  .records .empty p {max-width: 18em}
+  .records .metrics > div {
+    padding-left: 15px;
+  }
+  .records .metrics b {
+    font-size: 17px;
+  }
+  .records .history [data-download] {
+    font-size: 13px;
+    padding: 0 9px;
+  }
+  .records .history li p {
+    font-size: 12px;
+  }
+  .records .empty p {
+    max-width: 18em;
+  }
 }
