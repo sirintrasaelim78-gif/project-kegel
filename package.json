@@ -1,0 +1,19 @@
+{
+  "name": "project-kegel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "paper": "node tools/paper.mjs",
+    "film": "node video/render.mjs",
+    "test": "node --test simulation/*.test.mjs && node simulation/generate.mjs --check",
+    "test:ui": "node tools/check-training.mjs && node tools/check-lab.mjs",
+    "atlas": "node tools/atlas.mjs"
+  },
+  "devDependencies": {
+    "three": "0.169.0",
+    "playwright-core": "1.55.0",
+    "marked": "15.0.12",
+    "esbuild": "0.25.10"
+  }
+}

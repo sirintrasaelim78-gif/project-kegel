@@ -1,0 +1,223 @@
+{
+  "version": "1.0.0",
+  "type": "uncalibrated_simulation",
+  "defaults": {
+    "action": "target",
+    "breath": "natural",
+    "posture": "standing",
+    "legs": 0,
+    "pelvis": 0,
+    "trunk": 0,
+    "effort": 50,
+    "hold": 3,
+    "rest": 6,
+    "reps": 5,
+    "scenario": "base"
+  },
+  "actions": {
+    "target": {
+      "target": 1,
+      "glutes": 0,
+      "abdomen": 0,
+      "recovery": 1
+    },
+    "glutes": {
+      "target": 0,
+      "glutes": 1,
+      "abdomen": 0,
+      "recovery": 1
+    },
+    "brace": {
+      "target": 0,
+      "glutes": 0,
+      "abdomen": 1,
+      "recovery": 1
+    },
+    "gas": {
+      "target": 1,
+      "glutes": 0,
+      "abdomen": 0,
+      "recovery": 1
+    },
+    "urine": {
+      "target": 1,
+      "glutes": 0,
+      "abdomen": 0,
+      "recovery": 1
+    },
+    "co": {
+      "target": 1,
+      "glutes": 1,
+      "abdomen": 1,
+      "recovery": 1
+    },
+    "tension": {
+      "target": 1,
+      "glutes": 0,
+      "abdomen": 0,
+      "recovery": 0.25
+    }
+  },
+  "breath": {
+    "natural": 0,
+    "inhale": 0.1,
+    "exhale": -0.1,
+    "hold": 0.2
+  },
+  "postures": {
+    "standing": {
+      "unsupported": 1,
+      "thighAngle": 0
+    },
+    "seated": {
+      "unsupported": 1,
+      "thighAngle": 0
+    },
+    "supine": {
+      "unsupported": 0,
+      "thighAngle": 0
+    },
+    "side": {
+      "unsupported": 0,
+      "thighAngle": 0
+    },
+    "squat": {
+      "unsupported": 1,
+      "thighAngle": 45
+    }
+  },
+  "scenarios": {
+    "low": {
+      "s": 0,
+      "k": 0,
+      "a": 0,
+      "T": 60,
+      "R": 10
+    },
+    "base": {
+      "s": 1,
+      "k": 1,
+      "a": 0.1,
+      "T": 30,
+      "R": 20
+    },
+    "high": {
+      "s": -1,
+      "k": 3,
+      "a": 0.2,
+      "T": 15,
+      "R": 40
+    }
+  },
+  "constants": {
+    "widthCoefficient": 0.15,
+    "trunkCoefficient": 0.5,
+    "pressureCoefficient": 0.25,
+    "markerTransfer": 0.5
+  },
+  "designs": {
+    "actions": {
+      "action": [
+        "target",
+        "glutes",
+        "brace",
+        "gas",
+        "urine",
+        "co",
+        "tension"
+      ],
+      "breath": [
+        "natural",
+        "inhale",
+        "exhale",
+        "hold"
+      ]
+    },
+    "posture": {
+      "posture": [
+        "standing",
+        "seated",
+        "supine",
+        "side",
+        "squat"
+      ],
+      "legs": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        90
+      ],
+      "pelvis": [
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "trunk": [
+        -30,
+        -15,
+        0,
+        15,
+        30
+      ],
+      "breath": [
+        "natural",
+        "inhale",
+        "exhale"
+      ]
+    },
+    "effort": {
+      "effort": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    "fatigue": {
+      "hold": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        15
+      ],
+      "rest": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        15
+      ],
+      "reps": [
+        5,
+        10,
+        20,
+        30,
+        50,
+        100
+      ],
+      "effort": [
+        25,
+        50,
+        75
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f9fc">
+<title>人类自主性提肛行为中的肌肉募集、姿态依赖性及收缩效率研究 · Project Kegel</title>
+<link rel="icon" href="../website/icon.svg"><link rel="stylesheet" href="../website/main.css"><link rel="stylesheet" href="paper.css">
+</head>
+<body id="top">
+<header><div class="bar">
+  <a class="brand" href="../#train"><img alt="" src="../website/icon.svg">Project Kegel</a>
+  <nav><a href="../#train" data-icon="circle">训练</a><a href="../#lab" data-icon="flask">实验室</a><a href="../#records" data-icon="chart">记录</a><a href="#top" data-icon="book" aria-current="page" class="selected">论文</a></nav>
+  <div class="actions"><a href="paper.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>下载 PDF</a></div>
+</div></header>
+<main>
+<aside aria-label="论文目录"><details open><summary>论文目录</summary><div><a href="#s1"><span>01</span>摘要</a><a href="#s2"><span>02</span>研究背景与人类提肛行为概述</a><a href="#s3"><span>03</span>盆底肌解剖学基础</a><a href="#s4"><span>04</span>计算模型与实验方法</a><a href="#s5"><span>05</span>五组实验结果</a><a href="#s6"><span>06</span>收缩效率与疲劳分析</a><a href="#s7"><span>07</span>男性盆底肌功能讨论</a><a href="#s8"><span>08</span>实际训练建议</a><a href="#s9"><span>09</span>模型局限性</a><a href="#s10"><span>10</span>结论</a><a href="#s11"><span>11</span>参考文献</a></div></details></aside>
+<article>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>研究问题与文献观察</div>
+  <div class="copy"><div class="lead"><h1>人类自主性提肛行为中的<br class="narrow">肌肉募集、<br>姿态依赖性<br class="narrow">及收缩效率研究</h1><p><strong>为什么你以为自己在提肛，实际上可能只是在夹屁股？</strong></p><div>Project Kegel · 计算生物力学教学实验与叙述性文献综述 · 未经同行评审</div></div><section id="s1"><h2><span>01</span>摘要</h2><p>提肛可以在会上进行。问题在于，会议有纪要，盆底肌没有。按下开始键，四十五秒后收获一条训练记录，我们对身体内部发生的事究竟知道多少？</p>
+<p>我们对照人体研究，用两根对称斜索和一个疲劳变量，考察动作、姿势、强度与时间安排，另以文献讨论男性盆底功能。四组计算共输出 14,532 行结果。改变一项几何假设，双腿张开对抬升的影响可以消失或反向。在总时长和收缩总量相同的模拟中，仅改变读数时刻，三种节奏的疲劳排序就会颠倒。人体研究也提示，口令偏好与超声所见并不总是一致。网站可以记录练习时间，无法核实哪块肌肉完成了任务。</p>
+</section>
+<section id="s2"><h2><span>02</span>研究背景与人类提肛行为概述</h2><p>如果有人说自己每天提肛一百次，我们通常会追问坚持了多久。本研究提出一个稍显冒犯的问题。<strong>这份考勤表上，究竟是哪块肌肉在打卡？</strong></p>
+<p>Stafford 等请 15 名健康男性按四种口令做次最大收缩，同时观察会阴超声、肌电和腹压，其中仅 3 人接受更深入的电极测量。要求收紧肛门时，肛门括约肌活动最强。换成想象阴茎缩短时，尿道中段向背侧移动最多，尿道横纹括约肌活动最强。要求抬高膀胱时，腹肌电活动和腹压增幅最大。仅换一句话，几个观测指标就有了不同<span class="keep">的优胜者。<sup>〔<a href="#ref-1">1</a>〕</sup></span></p>
+<p>Ben Ami 等又请 35 名男性物理治疗专业学生依次尝试六种口令，用腹部超声追踪膀胱底。<strong>只有 12 人最喜欢的口令恰好让自己的膀胱底向上移动最多。</strong> 其余 23 人仍可能完成有效收缩。喜欢哪句、有没有上移、上移多少，分别是<span class="keep">三个问题。<sup>〔<a href="#ref-2">2</a>〕</sup></span></p>
+<p>据此，我们比较几种可能的动作机制，检验哪些结论会随模型假设而改变。项目没有招募受试者，也没有向任何人的臀大肌发出问卷。</p>
+</section><figure class="survey">
+  <div class="dots" aria-hidden="true"><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i class="yes"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <figcaption><b>图 1　人体观察</b><strong>12 <small>/ 35 人</small></strong>
+  最喜欢的口令与膀胱底上移最多的口令相同。每个圆点代表一名参与者。<a href="#ref-2">〔2〕</a></figcaption>
+</figure></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>01　/　06</b></footer>
+</div>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>解剖基础与静态模型</div>
+  <div class="copy"><section id="s3"><h2><span>03</span>盆底肌解剖学基础</h2><p>盆底由多层组织组成，跨过骨盆下口，支撑膀胱、直肠等器官。提肛肌包括耻骨直肠肌、耻骨尾骨肌和髂尾骨肌。尿道和肛门周围还有参与闭合的括约肌。排尿、排便也需要肌肉按时放松。日常所说的“提肛”可能指局部收紧、内部上提，或两<span class="keep">者的组合。<sup>〔<a href="#ref-1">1</a>，<a href="#ref-3">3</a>〕</sup></span></p>
+<p>臀大肌位于这套支撑结构外侧。对 23 名未产女性的研究在六种体位记录肌电，并用磁共振观察结构变化，发现提肛肌与臀大肌可同步活动。另一项研究从 19 名女性盆底物理治疗师获得测压数据，直接收缩盆底肌时，盆底区域的压力高于单练臀肌时。两项结果可以同时成立。臀部跟着动，不能单独证明动作失败。单独夹臀，也不能保证获得相同的<span class="keep">盆底负荷。<sup>〔<a href="#ref-4">4</a>，<a href="#ref-5">5</a>〕</sup></span></p>
+<p>还有一个容易忽视的方向问题。9 名无盆底功能障碍的女性完成多种动作时，盆底肌电活动与腹压都曾升高，研究者仅在直接收缩盆底肌或收缩腹横肌时观察到膀胱颈抬升。另有 8 名健康未产女性的动态磁共振显示，吸气时膈肌与盆底向足侧移动，呼气时向头侧移动。肌电、压力和运动方向各自提供<span class="keep">不同信息。<sup>〔<a href="#ref-6">6</a>，<a href="#ref-7">7</a>〕</sup></span></p>
+</section>
+<section id="s4"><h2><span>04</span>计算模型与实验方法</h2></section>
+<section id="s4.1"><h3><span>4.1</span>三类资料</h3><p><strong>文献实测</strong>取自原研究报告的组别、人数、单位及观察结果。本文按研究问题选取文献，未做系统检索或合并效应量。<strong>计算模拟</strong>由公开方程生成，所有系数均为教学设定，未用人体数据拟合。<strong>示意动画</strong>用颜色、透明度和放大动作帮助辨认结构。画面亮度不表示肌电强度，动画中的移动距离不供测量。</p>
+</section>
+<section id="s4.2"><h3><span>4.2</span>静态模型</h3><p>将强度滑块除以 100 得到输入 e。目标肌开关打开时，驱动 d 等于 e，关闭时为零。腹部和臀部也各有一个独立开关。开关只定义假想任务，不代表肌肉激活百分比。基准测试为站立、自然呼吸、三个角度均为零、直接收缩，e 为 0.5。只改变各实验指定的变量。</p>
+<p>两根斜索左右对称，横向拉力抵消。以 α、β、γ 分别表示双腿开角、骨盆倾角和躯干倾角，角度以度记录。横向跨度 w = 1 + 0.15s sin(α/2)，相对索长 L = √((1 + w²)/2)，牵拉方向 θ = β − sγ/2。主动上提分量为 Q = d(1 + k) cos(θ) / ((1 + kd)L)。</p>
+<p>腹压变化代理量 P = B + eA + a(d² + m)。A 是腹部开关。自然呼吸、吸气、呼气和屏气的偏移量 B 依次取 0、0.1、−0.1 和 0.2。站立和正坐时，支撑力矩代理量 m 取躯干倾角正弦的绝对值。仰卧和侧卧时取零，半蹲时在站立值上加 sin(45°)。这些规则将体位差异压缩为几何和外部支撑两项假设。</p>
+<p>初始抬升量 Y = Q − P/4，正值表示上移，负值表示下移。膀胱颈标记取 Y/2，单位输入效率取 Y/e。两种位移与压力均无量纲。标记恒为抬升量的一半，不能充当对模型的独立验证。</p>
+</section><figure class="mechanics">
+  <svg aria-hidden="true" viewBox="0 0 260 136">
+    <path d="M24 21H236M130 8V130" stroke="#acc9d0" stroke-dasharray="4 4" fill="none"/>
+    <path d="M33 21L130 92L227 21" fill="none" stroke="#3373c1" stroke-width="3"/>
+    <g fill="#fff" stroke="#3373c1" stroke-width="4"><circle cx="33" cy="21" r="5"/><circle cx="227" cy="21" r="5"/><circle cx="130" cy="92" r="6"/></g>
+    <path d="M130 84V18M124 25L130 17L136 25" stroke="#00887e" stroke-width="3" fill="none"/>
+    <path d="M130 100V127M124 120L130 128L136 120" stroke="#ae582f" stroke-width="3" fill="none"/>
+    <g font-size="15" font-weight="650"><text x="144" y="40" fill="#00736c">Q</text><text x="144" y="122" fill="#ac532d">P / 4</text><text x="62" y="67" fill="#316bae">L</text></g>
+  </svg>
+  <figcaption><b>图 2　对称斜索模型</b><strong>Y = Q − P / 4</strong>
+  横向分量相互抵消。主动上提分量 Q 与压力项 P / 4 共同决定净抬升量 Y。箭头仅表示方向。</figcaption>
+</figure></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>02　/　06</b></footer>
+</div>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>计算实验与几何假设</div>
+  <div class="copy"><section id="s4.3"><h3><span>4.3</span>循环与敏感性分析</h3><p>每组从疲劳状态 f = 0 开始。收缩 h 秒后得到 F = 1 − (1 − f) exp(−d²h/T)，放松 r 秒后令 f = F exp(−r/R)，再进入下一轮。放松不全情景只把有效休息缩短为 r/4。T 与 R 是以秒为单位的假定时间常数。F 记录收缩结束的瞬间，f 记录休息结束的瞬间。</p>
+<p>按 s、k、a、T、R 的顺序，弱耦合情景取（0，0，0，60，10），基准取（1，1，0.1，30，20），反向耦合情景取（−1，3，0.2，15，40）。这三套参数用来检验假设，不能解释为三类人群或统计置信区间。</p>
+<p>四张表分别覆盖 28、4,050、10 和 756 个设计点，各运行三套参数。跨表默认条件有重叠，按全部输入去重后有 14,520 种情景。逐次轨迹是同一计算过程的时间切片。没有把行数当作样本量，也没有对确定性结果做显著性检验。</p>
+</section>
+<section id="s5"><h2><span>05</span>五组实验结果</h2></section>
+<section id="s5.1"><h3><span>5.1</span>谁在收缩</h3><p>七种动作各与四种呼吸条件组合。在基准情景、自然呼吸下，直接收缩的 Y 为 0.660，单独夹臀为 0，单独收腹为 −0.125，三者共同收缩为 0.535。夹臀为零源于关闭目标开关且不计臀部对斜索的传力。如果真人出现协同收缩，这条设定就不再适用。</p>
+<p>想象忍住排气和想象控制尿流均打开同一个目标开关，模型无法区分两句口令。回到人体研究，35 人中听到“收紧肛门”后有 33 人膀胱底上移，听到“想象止住尿流”后有 31 人上移，听到结合吸气、呼气、上提盆底和内收肚脐的复合指令后有 9 人上移。这是同一批人的重复观察，不能从中分离呼吸或收腹各<span class="keep">自的影响。<sup>〔<a href="#ref-2">2</a>〕</sup></span></p>
+</section>
+<section id="s5.2"><h3><span>5.2</span>哪个角度更好</h3><p>五种体位配合六档腿角、九档骨盆倾角、五档躯干倾角及三种呼吸条件。固定站姿、自然呼吸及骨盆和躯干零倾角，把腿角从 0° 增至 90°。弱耦合情景的 Y 保持 0.500，基准从 0.660 降至 0.626，反向耦合从 0.788 升至 0.831。</p>
+<p>决定方向的是开腿让斜索相对变长还是变短。不同假设都能画出平滑曲线，仅凭图形无法判断哪一种接近身体。一项纳入 11 项女性横断面研究的综述比较仰卧与站立时的最大自主收缩，标准化均差为 −0.22，95% 置信区间从 −0.72 到 0.28。该结果未检出明确差异，亦未回答哪一个具体<span class="keep">腿角最优。<sup>〔<a href="#ref-8">8</a>〕</sup></span></p>
+</section><figure class="graph"><figcaption><b>图 3　模拟</b>双腿张开后，初始抬升量如何改变？</figcaption>
+  <svg viewBox="0 0 536 204" role="img" aria-label="相对零度，九十度时反向耦合情景的抬升量增加，弱耦合情景不变，基准情景下降。">
+  <path d="M16 14L16 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="16" y="197" text-anchor="middle" fill="#355269">0°</text><path d="M74.95 14L74.95 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="74.95" y="197" text-anchor="middle" fill="#355269">15°</text><path d="M133.9 14L133.9 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="133.9" y="197" text-anchor="middle" fill="#355269">30°</text><path d="M192.85 14L192.85 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="192.85" y="197" text-anchor="middle" fill="#355269">45°</text><path d="M251.8 14L251.8 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="251.8" y="197" text-anchor="middle" fill="#355269">60°</text><path d="M369.7 14L369.7 174" stroke="#cddfe4" stroke-dasharray="4 4"/><text x="369.7" y="197" text-anchor="middle" fill="#355269">90°</text><polyline points="16,100 74.95,86.85790493999997 133.9,73.81982916999992 192.85,61.122169539999895 251.8,49.00035930999991 369.7,27.387182570000007" stroke="#107d75" fill="none" stroke-width="3"/><circle cx="16" cy="100" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="74.95" cy="86.85790493999997" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="133.9" cy="73.81982916999992" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="192.85" cy="61.122169539999895" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="251.8" cy="49.00035930999991" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="369.7" cy="27.387182570000007" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><text x="385.7" y="33.38718257000001" text-anchor="start" fill="#107d75">反向耦合</text><text x="533" y="33.38718257000001" text-anchor="end" fill="#107d75">+0.043</text><polyline points="16,100 74.95,100 133.9,100 192.85,100 251.8,100 369.7,100" stroke="#3969bd" fill="none" stroke-width="3"/><circle cx="16" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="74.95" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="133.9" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="192.85" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="251.8" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="369.7" cy="100" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><text x="385.7" y="106" text-anchor="start" fill="#3969bd">弱耦合</text><text x="533" y="106" text-anchor="end" fill="#3969bd">0.000</text><polyline points="16,100 74.95,110.84508521 133.9,121.39781520999993 192.85,131.48352803999998 251.8,140.94123904000003 369.7,157.40811205000006" stroke="#a75328" fill="none" stroke-width="3"/><circle cx="16" cy="100" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="74.95" cy="110.84508521" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="133.9" cy="121.39781520999993" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="192.85" cy="131.48352803999998" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="251.8" cy="140.94123904000003" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="369.7" cy="157.40811205000006" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><text x="385.7" y="163.40811205000006" text-anchor="start" fill="#a75328">基准</text><text x="533" y="163.40811205000006" text-anchor="end" fill="#a75328">-0.034</text></svg>
+  <small>纵向变化为各情景相对自身 0° 时的差值，无量纲。点为计算结果，线段仅连接相邻设计点。</small>
+</figure></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>03　/　06</b></footer>
+</div>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>输入强度与收缩节奏</div>
+  <div class="copy"><section id="s5.3"><h3><span>5.3</span>多用一成力，换来多少位移</h3><p>强度从 10 到 100，每次增加 10。基准情景下，首段的 Y 增量为 0.151，末段为 0.048。弱耦合情景中两段均为 0.100。前者在方程中加入了饱和项和二次压力项，后者将其关闭。因此，边际增量变小可以由公式产生，无法据此划定人体的最佳力度。</p>
+<p>独立的人体研究纳入 68 名压力性尿失禁女性和 14 名无尿失禁、无阴道分娩史的对照。参与者直立，先做最大收缩，再做次最大收缩。原文表 1 显示，次最大收缩时两组膀胱颈的合位移中位数均为 4 毫米，腹压增幅均较小。尿失禁组维持收缩的中位时间从 11 秒延长到 33 秒，对照组从 10 秒延长到 46 秒。这些时长不宜照搬，研究中的“次最大”也无法换算成网页上<span class="keep">的某一档。<sup>〔<a href="#ref-9">9</a>〕</sup></span></p>
+</section>
+<section id="s5.4"><h3><span>5.4</span>一次提多久，一天提多少次</h3><p>将七档收缩时长、六档放松时长、六档次数与三档输入组合。基准情景下，输入 50，收缩 5 秒，重复 10 次。放松分别取 1、5、15 秒时，最后一次收缩末的 F 为 0.280、0.153、0.075。计入末次放松，总时长也从 60 秒依次增至 100 和 200 秒。若只报疲劳下降，就遗漏了额外投入的时间。</p>
+<p><strong>把三份计划都锁定在 100 秒，结果更有意思。</strong> 每份均收缩 50 秒、放松 50 秒，输入仍为 50。依次采用收一秒松一秒做 50 次、收五秒松五秒做 10 次、收十秒松十秒做 5 次。最后一次收缩刚结束时，F 依次为 0.139、0.153、0.171。等到第 100 秒，最后一段放松也结束了，f 依次为 0.132、0.119、0.104。<strong>排序完全颠倒。</strong> 长周期承受更长的连续负荷，也在读数之前获得更长的连续休息。</p>
+</section><figure class="graph"><figcaption><b>图 4　模拟</b>同一组计划，两次读数的排序相反</figcaption>
+  <svg viewBox="0 0 536 192" role="img" aria-label="末次收缩后长周期疲劳值最高，末次放松后长周期疲劳值最低。">
+  <text x="175" y="23" text-anchor="middle" fill="#355269">末次收缩后 F</text><text x="373" y="23" text-anchor="middle" fill="#355269">末次放松后 f</text>
+  <path d="M176 35L176 180" stroke="#cddfe4" stroke-dasharray="4 4"/><path d="M372 35L372 180" stroke="#cddfe4" stroke-dasharray="4 4"/><path d="M176 110.449402L372 122.61037300000004" stroke="#107d75" stroke-width="3"/><circle cx="176" cy="110.449402" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><circle cx="372" cy="122.61037300000004" r="4.4" fill="white" stroke="#107d75" stroke-width="2.8"/><text x="6" y="116.449402" text-anchor="start" fill="#107d75">1 秒 × 50</text><text x="160" y="116.449402" text-anchor="end" fill="#107d75">0.139</text><text x="388" y="128.61037300000004" text-anchor="start" fill="#107d75">0.132</text><text x="529" y="128.61037300000004" text-anchor="end" fill="#107d75">1 秒 × 50</text><path d="M176 85.14133720000001L372 145.89561760000004" stroke="#3969bd" stroke-width="3"/><circle cx="176" cy="85.14133720000001" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><circle cx="372" cy="145.89561760000004" r="4.4" fill="white" stroke="#3969bd" stroke-width="2.8"/><text x="6" y="91.14133720000001" text-anchor="start" fill="#3969bd">5 秒 × 10</text><text x="160" y="91.14133720000001" text-anchor="end" fill="#3969bd">0.153</text><text x="388" y="151.89561760000004" text-anchor="start" fill="#3969bd">0.119</text><text x="529" y="151.89561760000004" text-anchor="end" fill="#3969bd">5 秒 × 10</text><path d="M176 51.78456340000004L372 172.97919340000004" stroke="#a75328" stroke-width="3"/><circle cx="176" cy="51.78456340000004" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><circle cx="372" cy="172.97919340000004" r="4.4" fill="white" stroke="#a75328" stroke-width="2.8"/><text x="6" y="57.78456340000004" text-anchor="start" fill="#a75328">10 秒 × 5</text><text x="160" y="57.78456340000004" text-anchor="end" fill="#a75328">0.171</text><text x="388" y="178.97919340000004" text-anchor="start" fill="#a75328">0.104</text><text x="529" y="178.97919340000004" text-anchor="end" fill="#a75328">10 秒 × 5</text></svg>
+  <small>标签为单次收缩秒数 × 次数。每次放松与收缩等长。三组均用时 100 秒，疲劳指标无量纲。</small>
+</figure><section id="s5.5"><h3><span>5.5</span>男性盆底功能</h3><p>本组仅核对人体解剖与临床文献。坐骨海绵体肌收缩可参与提高阴茎硬度，球海绵体肌的节律性收缩参与射精时的排出过程。相关临床研究涉及特定症状与干预，不提供从模型抬升量换算到性功能变<span class="keep">化的依据。<sup>〔<a href="#ref-11">11</a>，<a href="#ref-12">12</a>〕</sup></span></p>
+</section></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>04　/　06</b></footer>
+</div>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>讨论与结论</div>
+  <div class="copy"><section id="s6"><h2><span>06</span>收缩效率与疲劳分析</h2><p>单位输入效率回答的是一单位输入对应多少初始位移。另一种算法把每段收缩期的 Q 乘以当时的剩余能力 1 − f，积分后除以包含休息的总时长。在上面的三份百秒计划中，后一指标依次为 0.3011、0.3008、0.2998。三组的时间平均值很接近，局部峰值却不同。若把成绩单压缩成一个分数，就会丢掉这种差别。</p>
+<p>程序还记录剩余能力首次低于目标驱动的轮次。这只是算术阈值，未测量其他肌肉何时加入。现实中的耐力终点也需要事先定义。Burti 等以一秒收、一秒松的任务比较 56 名女性，压力性尿失禁组和对照组达到 Borg 主观用力评分 10 分的时间分别为 9.1 和 14.19 分钟。主观用力评分与本模型的疲劳变量没有标定关系。模型不包含跨日适应或长期疗效，无法从一组动作推导<span class="keep">每日次数。<sup>〔<a href="#ref-10">10</a>〕</sup></span></p>
+</section>
+<section id="s7"><h2><span>07</span>男性盆底肌功能讨论</h2><p>肌力描述主动产生力的能力，静息张力描述未刻意用力时的紧张状态，协调还要求在排尿等任务中及时放松。持续紧绷可能伴随盆腔疼痛、排尿启动困难或性活动相关疼痛。训练日志里再多一个对勾，也回答不了肌肉能否在需<span class="keep">要时放松。<sup>〔<a href="#ref-3">3</a>，<a href="#ref-13">13</a>〕</sup></span></p>
+<p>勃起涉及神经信号、血流和组织反应。Myers 与 Smith 汇总了 10 项针对勃起功能障碍或早泄的试验，报告部分训练干预可能有益，但研究质量为低至中等，干预差异较大，未确定最佳方案。不能据此向无症状人群承诺改善，也不能把计时器等同于研究中的<span class="keep">专业干预。<sup>〔<a href="#ref-11">11</a>，<a href="#ref-12">12</a>〕</sup></span></p>
+</section>
+<section id="s8"><h2><span>08</span>实际训练建议</h2><ul>
+<li>先想象要忍住一次排气，感受内部轻轻向内、向上提拉。自然呼吸，不刻意夹臀、夹腿或绷紧腹部。每次结束后慢慢、<span class="keep">充分放松。<sup>〔<a href="#ref-3">3</a>，<a href="#ref-14">14</a>，<a href="#ref-15">15</a>〕</sup></span></li>
+<li>只把止住尿流当作动作意象，不要反复在排尿途中练习。留置导尿管期间不要做凯<span class="keep">格尔练习。<sup>〔<a href="#ref-14">14</a>，<a href="#ref-15">15</a>〕</sup></span></li>
+<li>网站的三秒收、六秒松、五次循环是一段体验计时。练习安排应根据个人情况确定。若出现疼痛、持续紧绷或排尿困难，请停止练习并向医生或盆底康复专业人员咨询。难以辨认目标肌群时也可寻求<span class="keep">专业评估。<sup>〔<a href="#ref-13">13</a>–<a href="#ref-15">15</a>〕</sup></span></li>
+</ul>
+</section>
+<section id="s9"><h2><span>09</span>模型局限性</h2><p>两根斜索无法重建个体骨盆、软组织变形与神经控制。坐姿与站姿共用支撑规则，侧卧与仰卧也共用规则。相同输出来自相同设定。三个情景同时改变多个系数，跨情景绝对差值不能归因于单个参数。疲劳模型也忽略了动作切换所需的时间和学习效应。</p>
+<p>文献涉及不同性别、症状和测量位置。膀胱底、膀胱颈与尿道中段的位移不能互换。未来更有价值的验证，是让同一参与者按随机顺序尝试口令，在统一体位、呼吸和读数时点下同步记录超声、肌电和腹压，再拿另一批数据检验事先写好的预测。</p>
+</section>
+<section id="s10"><h2><span>10</span>结论</h2><p><strong>最喜欢的口令未必让膀胱底上移最多，最亮的角度也可能只反映程序员选了哪条公式。</strong> 连比较两种练法谁更累，都得先约定在收缩结束时看，还是等放松结束再看。计时器能证明四十五秒已经过去。至于这四十五秒谁在工作，仍需独立观察。</p>
+</section></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>05　/　06</b></footer>
+</div>
+<div class="sheet">
+  <div class="mast"><div><img src="../website/icon.svg" alt="">Project Kegel</div>参考文献</div>
+  <div class="copy"><section id="s11"><h2><span>11</span>参考文献</h2><ol>
+<li id="ref-1">Stafford RE 等，2016。<a href="https://pubmed.ncbi.nlm.nih.gov/25727781/">男性在不同口令下的盆底肌活动模式</a>。<span class="journal">Neurourol Urodyn 35，457–463。</span></li>
+<li id="ref-2">Ben Ami N 等，2022。<a href="https://www.mdpi.com/1660-4601/19/19/12031">青年男性盆底收缩口令研究，表 2 与偏好分析</a>。<span class="journal">Int J Environ Res Public Health 19，12031。</span></li>
+<li id="ref-3">Cleveland Clinic。<a href="https://my.clevelandclinic.org/health/body/22729-pelvic-floor-muscles">盆底肌解剖与功能</a>。</li>
+<li id="ref-4">Soljanik I 等，2012。<a href="https://pubmed.ncbi.nlm.nih.gov/22692630/">女性提肛肌与臀大肌的功能联系</a>。<span class="journal">Arch Gynecol Obstet 286，931–938。</span></li>
+<li id="ref-5">Kruger J 等，2019。<a href="https://pubmed.ncbi.nlm.nih.gov/30592502/">收缩相关肌群能否替代直接训练</a>。<span class="journal">Neurourol Urodyn 38，677–683。</span></li>
+<li id="ref-6">Junginger B 等，2010。<a href="https://pubmed.ncbi.nlm.nih.gov/19730763/">腹部和盆底任务中的肌电、腹压与膀胱颈</a>。<span class="journal">Int Urogynecol J 21，69–77。</span></li>
+<li id="ref-7">Talasz H 等，2011。<a href="https://pubmed.ncbi.nlm.nih.gov/20809211/">呼吸时膈肌与盆底的动态磁共振观察</a>。<span class="journal">Int Urogynecol J 22，61–68。</span></li>
+<li id="ref-8">Huang L 等，2023。<a href="https://pubmed.ncbi.nlm.nih.gov/38020153/">女性不同体位下盆底肌功能的系统综述</a>。<span class="journal">Front Med 10，1252779。</span></li>
+<li id="ref-9">Junginger B 等，2018。<a href="https://pubmed.ncbi.nlm.nih.gov/30069729/">次最大收缩、膀胱颈抬升与腹压</a>。<span class="journal">Int Urogynecol J 29，1681–1687。</span></li>
+<li id="ref-10">Burti JS 等，2015。<a href="https://pubmed.ncbi.nlm.nih.gov/24756987/">有无尿失禁的女性盆底耐力比较</a>。<span class="journal">Neurourol Urodyn 34，544–548。</span></li>
+<li id="ref-11">Clement P 与 Giuliano F，2015。<a href="https://pubmed.ncbi.nlm.nih.gov/26003237/">男性生殖器官解剖与生理</a>。<span class="journal">Handb Clin Neurol 130，19–37。</span></li>
+<li id="ref-12">Myers C 与 Smith M，2019。<a href="https://pubmed.ncbi.nlm.nih.gov/30979506/">男性性功能相关盆底肌训练的系统综述</a>。<span class="journal">Physiotherapy 105，235–243。</span></li>
+<li id="ref-13">Cleveland Clinic。<a href="https://my.clevelandclinic.org/health/diseases/22870-hypertonic-pelvic-floor">盆底高张的表现与评估</a>。</li>
+<li id="ref-14">NIDDK。<a href="https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises">凯格尔练习指导</a>。</li>
+<li id="ref-15">Memorial Sloan Kettering Cancer Center。<a href="https://www.mskcc.org/cancer-care/patient-education/pelvic-floor-muscle-kegel-exercises-males">男性盆底肌训练指导</a>。</li>
+</ol>
+</section></div>
+  <footer><span>计算生物力学教学实验　/　未经同行评审</span><b>06　/　06</b></footer>
+</div>
+<div class="end"><a href="../#lab">在实验室里查看模型 →</a><a href="#top">返回页首 ↑</a></div>
+</article>
+</main>
+<script type="module" src="../website/icons.js"></script>
+<script>
+const compact=window.matchMedia('(max-width: 1050px)')
+const list=document.querySelector('aside details')
+const setMenu=()=>list.open=!compact.matches
+setMenu()
+compact.addEventListener('change',setMenu)
+list.addEventListener('click',e=>{if(compact.matches&&e.target.closest('a')) list.open=false})
+</script>
+</body></html>

@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "modules": {
+    "actions": {
+      "designPoints": 28,
+      "rows": 84
+    },
+    "posture": {
+      "designPoints": 4050,
+      "rows": 12150
+    },
+    "effort": {
+      "designPoints": 10,
+      "rows": 30
+    },
+    "fatigue": {
+      "designPoints": 756,
+      "rows": 2268
+    }
+  },
+  "designPointsSummed": 4844,
+  "scenarioCount": 3,
+  "resultRows": 14532,
+  "distinctInputVectorsAcrossModules": 14520,
+  "derivedTraceRows": 164808,
+  "files": {
+    "parameters/model.json": {
+      "bytes": 3276,
+      "sha256": "b098f95d4096404cef243ef20be0b19dd92c5027e67e32d777dffb21623cf28a"
+    },
+    "simulated/actions.csv": {
+      "rows": 84,
+      "bytes": 11782,
+      "sha256": "227a93822a4f26dfaa42ebc6588627e1d7d954ee0178b6e0cf90900a40f5ce2f"
+    },
+    "simulated/posture.csv": {
+      "rows": 12150,
+      "bytes": 2278568,
+      "sha256": "c476b1fb2f0efddedbf09c976b3c4b48119e21d5391117554b9fe72b5d0f737a"
+    },
+    "simulated/effort.csv": {
+      "rows": 30,
+      "bytes": 4891,
+      "sha256": "70b6885dd51219a6253df1d25fe48177c276958e257c156b1910af2c0383d7a7"
+    },
+    "simulated/fatigue.csv": {
+      "rows": 2268,
+      "bytes": 365889,
+      "sha256": "eb740349804f589df8bfcb01e388cb0b27efa73d06f10077c88b6eb5e3e68ddd"
+    },
+    "simulated/trace.csv": {
+      "rows": 164808,
+      "bytes": 5771959,
+      "sha256": "371d1bf9d66dfd5179af1c99897cfb294285d5fb0f4d71676482ffbfe27fe103"
+    }
+  }
+}

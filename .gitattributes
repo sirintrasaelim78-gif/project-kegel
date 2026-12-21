@@ -1,0 +1,7 @@
+*.csv text eol=lf
+*.json text eol=lf
+*.mp4 binary
+*.pdf binary
+*.png binary
+*.jpg binary
+visualization/anatomy.js linguist-generated=true -whitespace
